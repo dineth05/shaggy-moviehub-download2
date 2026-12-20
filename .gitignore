@@ -1,0 +1,16 @@
+# Never commit database credentials or local overrides
+/public/config.php
+/config.php
+.env
+.env.*
+!.env.example
+/vendor/
+/public/install.php
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

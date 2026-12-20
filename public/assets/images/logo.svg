@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 42 42">
+  <defs>
+    <linearGradient id="sdhGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e51d3d"/>
+      <stop offset="100%" stop-color="#b40f2e"/>
+    </linearGradient>
+    <filter id="sdhGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <rect width="42" height="42" rx="10" fill="#050505" stroke="url(#sdhGrad)" stroke-width="1.5"/>
+  <path d="M12 16h5v10h-5zM19 16h5v10h-5zM26 12h5v14h-5z" fill="url(#sdhGrad)" filter="url(#sdhGlow)"/>
+  <circle cx="21" cy="21" r="1.5" fill="#e51d3d"/>
+</svg>

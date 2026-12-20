@@ -1,0 +1,16 @@
+{
+  "name": "shaggy/download-hub",
+  "description": "SHAGGY DOWNLOAD HUB - Independent movie download platform",
+  "type": "project",
+  "license": "proprietary",
+  "require": {
+    "php": "^8.2",
+    "ext-pdo": "*",
+    "ext-pdo_mysql": "*"
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "preferred-install": "dist",
+    "sort-packages": true
+  }
+}
